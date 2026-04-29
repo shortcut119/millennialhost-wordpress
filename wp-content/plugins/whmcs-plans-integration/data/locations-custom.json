@@ -1,0 +1,11 @@
+{
+    "vietnam_hcmc": {
+        "key": "vietnam_hcmc",
+        "country": "Vietnam",
+        "state": null,
+        "city": "Ho Chi Minh City",
+        "flag": "vn",
+        "group_ids": ["3"],
+        "page_types": ["vps"]
+    }
+}

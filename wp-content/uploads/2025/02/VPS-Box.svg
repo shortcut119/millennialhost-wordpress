@@ -1,0 +1,9 @@
+<svg width="723" height="722" viewBox="0 0 723 722" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M28.667 261V194.334C28.667 94.3337 95.3337 27.667 195.334 27.667H528.667C628.667 27.667 695.334 94.3337 695.334 194.334V261" stroke="#2563CE" stroke-width="50" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.667 461V527.667C28.667 627.667 95.3337 694.333 195.334 694.333H528.667C628.667 694.333 695.334 627.667 695.334 527.667V461" stroke="#2563CE" stroke-width="50" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<g opacity="0.4">
+<path d="M185.308 269.676L361.974 372.011L537.307 270.343" stroke="#218BFF" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M362 553.343V371.677" stroke="#218BFF" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320.673 170.669L214.008 230.003C190.008 243.337 170.008 277.003 170.008 304.67V417.67C170.008 445.337 189.674 479.004 214.008 492.337L320.673 551.67C343.34 564.337 380.673 564.337 403.673 551.67L510.34 492.337C534.34 479.004 554.34 445.337 554.34 417.67V304.67C554.34 277.003 534.673 243.337 510.34 230.003L403.673 170.669C380.673 157.669 343.34 157.669 320.673 170.669Z" stroke="#218BFF" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

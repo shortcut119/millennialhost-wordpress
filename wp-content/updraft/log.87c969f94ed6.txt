@@ -1,0 +1,346 @@
+0000.000 (0) Opened log file at time: Thu, 08 Jan 2026 04:34:02 +0000 on https://millennialhost.com/newsitev4
+0000.002 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.9 PHP: 8.3.19 (fpm-fcgi, Linux server.millenial.host 5.4.271-1.el7.elrepo.x86_64 #1 SMP Wed Mar 6 14:47:25 EST 2024 x86_64) MySQL: 8.0.37 (max packet size=67108864) WPLANG: en_US Server: Apache safe_mode: 0 max_execution_time: 900 memory_limit: 4096M (used: 5.6M | 6M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: Y LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.004 (0) Free space on disk containing Updraft's temporary directory: 64924.7 MB
+0000.029 (0) Tasks: Backup files: 1 (schedule: daily) Backup DB: 1 (schedule: daily)
+0000.034 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.039 (0) Set semaphore last lock (fd) time to 2026-01-08 04:34:02
+0000.041 (0) Semaphore lock (fd) complete
+0000.046 (0) Backup run: resumption=0, nonce=87c969f94ed6, file_nonce=87c969f94ed6 begun at=1767846842 (0s ago), job type=backup
+0000.050 (0) Scheduling a resumption (1) after 300 seconds (1767847142) in case this run gets aborted
+0000.076 (0) Checking if we have a zip executable available
+0000.080 (0) Creation of backups of directories: beginning
+0000.086 (0) Beginning creation of dump of plugins (split every: 25 MB)
+0000.213 (0) Total entities for the zip file: 1251 directories, 6000 files (0 skipped as non-modified), 121 MB
+0000.221 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0000.227 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0000.232 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 300 files added (on-disk size: 0 KB)
+0000.237 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 400 files added (on-disk size: 0 KB)
+0000.242 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 500 files added (on-disk size: 0 KB)
+0000.247 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 600 files added (on-disk size: 0 KB)
+0000.252 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 700 files added (on-disk size: 0 KB)
+0000.257 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 800 files added (on-disk size: 0 KB)
+0000.262 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 900 files added (on-disk size: 0 KB)
+0000.268 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0000.269 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (22.1 MB, 6000 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0002.130 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1100 files added (on-disk size: 7003.8 KB)
+0002.137 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1200 files added (on-disk size: 7003.8 KB)
+0002.142 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1300 files added (on-disk size: 7003.8 KB)
+0002.147 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1400 files added (on-disk size: 7003.8 KB)
+0002.153 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1500 files added (on-disk size: 7003.8 KB)
+0002.158 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1600 files added (on-disk size: 7003.8 KB)
+0002.162 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1700 files added (on-disk size: 7003.8 KB)
+0002.168 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1800 files added (on-disk size: 7003.8 KB)
+0002.173 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 1900 files added (on-disk size: 7003.8 KB)
+0002.178 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2000 files added (on-disk size: 7003.8 KB)
+0002.180 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (7.8 MB, 6000 files batched, 1001 (2002) added so far); re-opening (prior size: 7003.8 KB)
+0003.060 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2100 files added (on-disk size: 9625.9 KB)
+0003.065 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2200 files added (on-disk size: 9625.9 KB)
+0003.084 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2300 files added (on-disk size: 9625.9 KB)
+0003.090 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2400 files added (on-disk size: 9625.9 KB)
+0003.110 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2500 files added (on-disk size: 9625.9 KB)
+0003.115 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2600 files added (on-disk size: 9625.9 KB)
+0003.135 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2700 files added (on-disk size: 9625.9 KB)
+0003.141 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2800 files added (on-disk size: 9625.9 KB)
+0003.160 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 2900 files added (on-disk size: 9625.9 KB)
+0003.166 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3000 files added (on-disk size: 9625.9 KB)
+0003.182 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (22.2 MB, 6000 files batched, 1001 (3003) added so far); re-opening (prior size: 9625.9 KB)
+0006.024 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3100 files added (on-disk size: 17335.4 KB)
+0006.029 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3200 files added (on-disk size: 17335.4 KB)
+0006.034 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3300 files added (on-disk size: 17335.4 KB)
+0006.039 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3400 files added (on-disk size: 17335.4 KB)
+0006.045 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3500 files added (on-disk size: 17335.4 KB)
+0006.050 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3600 files added (on-disk size: 17335.4 KB)
+0006.055 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3700 files added (on-disk size: 17335.4 KB)
+0006.060 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3800 files added (on-disk size: 17335.4 KB)
+0006.066 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 3900 files added (on-disk size: 17335.4 KB)
+0006.071 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4000 files added (on-disk size: 17335.4 KB)
+0006.073 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.2 MB, 6000 files batched, 1001 (4004) added so far); re-opening (prior size: 17335.4 KB)
+0007.180 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4100 files added (on-disk size: 21806.2 KB)
+0007.186 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4200 files added (on-disk size: 21806.2 KB)
+0007.191 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4300 files added (on-disk size: 21806.2 KB)
+0007.196 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4400 files added (on-disk size: 21806.2 KB)
+0007.201 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4500 files added (on-disk size: 21806.2 KB)
+0007.206 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4600 files added (on-disk size: 21806.2 KB)
+0007.211 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4700 files added (on-disk size: 21806.2 KB)
+0007.216 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4800 files added (on-disk size: 21806.2 KB)
+0007.221 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 4900 files added (on-disk size: 21806.2 KB)
+0007.226 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 5000 files added (on-disk size: 21806.2 KB)
+0007.228 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (5 MB, 6000 files batched, 1001 (5005) added so far); re-opening (prior size: 21806.2 KB)
+0007.763 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 5100 files added (on-disk size: 23279.8 KB)
+0007.768 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.tmp: 5200 files added (on-disk size: 23279.8 KB)
+0007.772 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): possibly approaching split limit (7.4 MB, 250 (5255) files added so far); last ratio: 0.2881; re-opening (prior size: 23279.8 KB)
+0008.744 (0) Zip size is at/near split limit (25 MB / 25 MB) - bumping index (from: 0)
+0009.233 (0) Creating zip file manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.list-temp.tmp)
+0009.251 (0) Successfully created zip file manifest (size: 440084)
+0009.255 (0) Created plugins zip (0) - 25570.3 KB in 8.7 s (2952.4 KB/s) (checksums: sha1: cc0cc53053357157bf13789e41e0b1bf8751215b, sha256: e70f61825cbc6bc81e1fa75b4402f2dd85a2414318486921104e07e34ae230a6)
+0009.269 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0009.271 (0) No remote despatch: user chose no remote backup service
+0009.273 (0) Recording as successfully uploaded: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip
+0009.276 (0) Deleting zip manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip.list.tmp)
+0009.278 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0009.283 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.tmp: 5300 files added (on-disk size: 0 KB)
+0009.287 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.tmp: 5400 files added (on-disk size: 0 KB)
+0009.292 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.tmp: 5500 files added (on-disk size: 0 KB)
+0009.296 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25 MB, 6000 files batched, 317 (5572) added so far); re-opening (prior size: 0 KB)
+0011.474 (0) A useful amount of data was added after this amount of zip processing: 3.4 s (normalised: 3.4 s, rate: 7582.7 KB/s)
+0011.476 (0) Performance is good - but we will not increase the amount of data we batch, as we are already at the present limit (time=3.3770549297333, normalised_time=3.3761240434804, max_time=11.475780010223, data points known=1, max_bytes=26214400)
+0011.482 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.tmp: 5600 files added (on-disk size: 5992.9 KB)
+0011.486 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.tmp: 5700 files added (on-disk size: 5992.9 KB)
+0011.491 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.tmp: 5800 files added (on-disk size: 5992.9 KB)
+0011.496 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.tmp: 5900 files added (on-disk size: 5992.9 KB)
+0011.501 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.tmp: 6000 files added (on-disk size: 5992.9 KB)
+0012.943 (0) Creating zip file manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.list-temp.tmp)
+0012.947 (0) Successfully created zip file manifest (size: 57454)
+0013.139 (0) Created plugins zip (1) - 11167.3 KB in 3.9 s (2877.7 KB/s) (sha1: 68d2d0214ed19083e4b4b85e6b3fa1f257434d80, sha256: f9089d1503ac0f50368132e67051a70f69ea2628b5af67c904cfe36cd112dd05)
+0013.145 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0013.147 (0) No remote despatch: user chose no remote backup service
+0013.149 (0) Recording as successfully uploaded: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip
+0013.152 (0) Deleting zip manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip.list.tmp)
+0013.155 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0013.160 (0) Beginning creation of dump of themes (split every: 25 MB)
+0013.171 (0) Total entities for the zip file: 62 directories, 486 files (0 skipped as non-modified), 14.7 MB
+0013.176 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0013.181 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0013.185 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0013.189 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0013.902 (0) Creating zip file manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-themes.zip.list-temp.tmp)
+0013.906 (0) Successfully created zip file manifest (size: 33892)
+0014.138 (0) Created themes zip (0) - 13126.9 KB in 1 s (13487 KB/s) (sha1: 6139692cfc14472b6fe2d4612e18d8355f6b5fed, sha256: 55fb4f64cf36da5de55bf401f688b49899ded01496405a4edd4a7d54eb15a4c4)
+0014.144 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0014.145 (0) No remote despatch: user chose no remote backup service
+0014.147 (0) Recording as successfully uploaded: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-themes.zip
+0014.151 (0) Deleting zip manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-themes.zip.list.tmp)
+0014.152 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0014.158 (0) Exclusion option setting (uploads): 
+0014.160 (0) Looking for candidates to backup in: /home/mljay1/public_html/newsitev4/wp-content/uploads
+0014.162 (0) finding files: forminator: adding to list (1)
+0014.164 (0) finding files: 2025: adding to list (2)
+0014.165 (0) finding files: 2026: adding to list (3)
+0014.167 (0) finding files: ao_ccss: adding to list (4)
+0014.169 (0) finding files: elementor: adding to list (5)
+0014.170 (0) finding files: whmcs-cache: adding to list (6)
+0014.172 (0) Beginning creation of dump of uploads (split every: 25 MB)
+0014.182 (0) Total entities for the zip file: 23 directories, 420 files (0 skipped as non-modified), 28.8 MB
+0014.187 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0014.192 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0014.196 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads.zip.tmp: 300 files added (on-disk size: 0 KB)
+0014.198 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25 MB, 420 files batched, 303 (303) added so far); re-opening (prior size: 0 KB)
+0014.523 (0) A useful amount of data was added after this amount of zip processing: 0.4 s (normalised: 0.4 s, rate: 60213.9 KB/s)
+0014.524 (0) Performance is good - but we will not increase the amount of data we batch, as we are already at the present limit (time=0.42542004585266, normalised_time=0.42515122865239, max_time=14.524159908295, data points known=1, max_bytes=26214400)
+0014.532 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): possibly approaching split limit (1.4 MB, 76 (379) files added so far); last ratio: 0.9525; re-opening (prior size: 24400.5 KB)
+0014.739 (0) Zip size is at/near split limit (24.7 MB / 25 MB) - bumping index (from: 0)
+0015.159 (0) Creating zip file manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads.zip.list-temp.tmp)
+0015.162 (0) Successfully created zip file manifest (size: 23747)
+0015.166 (0) Created uploads zip (0) - 25307 KB in 0.6 s (44625.4 KB/s) (checksums: sha1: 7e1d221f3d82304c9bf26d38ba10bd75585fbf97, sha256: 75f28646fcec0c956c4d8014e63454b36c4decb3be5e8b1aebbcc68127566b86)
+0015.177 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0015.178 (0) No remote despatch: user chose no remote backup service
+0015.180 (0) Recording as successfully uploaded: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads.zip
+0015.184 (0) Deleting zip manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads.zip.list.tmp)
+0015.185 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0015.190 (0) Zip: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads2.zip.tmp: 400 files added (on-disk size: 0 KB)
+0015.328 (0) Creating zip file manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads2.zip.list-temp.tmp)
+0015.329 (0) Successfully created zip file manifest (size: 3442)
+0015.362 (0) Created uploads zip (1) - 1501.4 KB in 0.2 s (7819.9 KB/s) (sha1: 0e28e08365de79463aee88c6fd71368b41daee7d, sha256: 8c8fcc2b90ed4fbb9eaf02ceb9c27fce5ee029bb6e04e7bbd8a108f702b38e46)
+0015.368 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0015.370 (0) No remote despatch: user chose no remote backup service
+0015.371 (0) Recording as successfully uploaded: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads2.zip
+0015.375 (0) Deleting zip manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads2.zip.list.tmp)
+0015.377 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0015.381 (0) No backup of mu-plugins: excluded by user's options
+0015.385 (0) Beginning backup of other directories found in the content directory (index: 0)
+0015.386 (0) Exclusion option setting (others): 
+0015.388 (0) Looking for candidates to backup in: /home/mljay1/public_html/newsitev4/wp-content
+0015.389 (0) finding files: plugins: skipping: this is the plugins directory
+0015.391 (0) finding files: 10web-page-cache-config: adding to list (1)
+0015.393 (0) finding files: autoptimize_404_handler.php: adding to list (2)
+0015.394 (0) finding files: uploads: skipping: this is the uploads directory
+0015.396 (0) finding files: db.php: adding to list (3)
+0015.397 (0) finding files: index.php: adding to list (4)
+0015.399 (0) finding files: cache: adding to list (5)
+0015.401 (0) finding files: upgrade-temp-backup: adding to list (6)
+0015.403 (0) finding files: upgrade: adding to list (7)
+0015.404 (0) finding files: themes: skipping: this is the themes directory
+0015.406 (0) finding files: updraft: skipping: this is the updraft directory
+0015.407 (0) finding files: whmcs-cache: adding to list (8)
+0015.412 (0) Unexpected: path (db.php) fails both is_file() and is_dir()
+0015.414 (0) Total entities for the zip file: 10 directories, 20 files (0 skipped as non-modified), 0.2 MB
+0015.431 (0) Creating zip file manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-others.zip.list-temp.tmp)
+0015.433 (0) Successfully created zip file manifest (size: 1419)
+0015.442 (0) Created others zip (0) - 36.1 KB in 0 s (1203 KB/s) (sha1: 56457a2cc53b587a36b3df4166f193ab6dd5a692, sha256: 944e95dd631e1b911847e5ff10de0f2dfcbe38ff24685b6f1197b6990a256dbb)
+0015.448 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0015.450 (0) No remote despatch: user chose no remote backup service
+0015.451 (0) Recording as successfully uploaded: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-others.zip
+0015.455 (0) Deleting zip manifest (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-others.zip.list.tmp)
+0015.457 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0015.468 (0) Saving backup status to database (elements: 10)
+0015.471 (0) Beginning creation of database dump (WordPress DB)
+0015.473 (0) Couldn't get the sql_mode value (N;); will not attempt any adjustment
+0015.477 (0) Testing potential mysqldump binary: /usr/bin/mysqldump
+0015.500 (0) Output: /*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;\n/*!40103 SET TIME_ZONE='+00:00' */;\n/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;\n/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;\n/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;\n/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;\nDROP TABLE IF EXISTS `wptk_options`;\n/*!40101 SET @saved_cs_client     = @@character_set_client */;\n/*!50503 SET character_set_client = utf8mb4 */ (truncated - 1564 bytes total)
+0015.502 (0) Working binary mysqldump found: /usr/bin/mysqldump
+0015.520 (0) Table wptk_options: Total expected rows (via COUNT): 696
+0015.574 (0) Table wptk_options: Rows added in this batch (next record: 13268): 692 (uncompressed bytes in this segment=1075521) in 0.06 seconds
+0015.584 (0) Table wptk_options: finishing file(s) (2, 175.2 KB)
+0015.590 (0) Table wptk_users: Total expected rows (via COUNT): 4
+0015.592 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0015.596 (0) Table wptk_users: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=1968) in 0.01 seconds
+0015.603 (0) Table wptk_users: finishing file(s) (2, 0.9 KB)
+0015.612 (0) Table wptk_usermeta: Total expected rows (via COUNT): 91
+0015.614 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0015.619 (0) Table wptk_usermeta: Rows added in this batch (next record: 94): 91 (uncompressed bytes in this segment=7119) in 0.01 seconds
+0015.628 (0) Table wptk_usermeta: finishing file(s) (2, 2.4 KB)
+0015.637 (0) Table wptk_commentmeta: Total expected rows (via COUNT): 0
+0015.641 (0) Table wptk_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=706) in 0.01 seconds
+0015.650 (0) Table wptk_commentmeta: finishing file(s) (2, 0.4 KB)
+0015.657 (0) Table wptk_comments: Total expected rows (via COUNT): 0
+0015.662 (0) Table wptk_comments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1714) in 0.01 seconds
+0015.668 (0) Table wptk_comments: finishing file(s) (2, 0.5 KB)
+0015.675 (0) Table wptk_links: Total expected rows (via COUNT): 0
+0015.678 (0) Table wptk_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1310) in 0.00 seconds
+0015.685 (0) Table wptk_links: finishing file(s) (2, 0.5 KB)
+0015.689 (0) Table wptk_postmeta: Total expected rows (approximate): 16832
+0029.980 (0) Table wptk_postmeta: binary mysqldump finished (writes: 588, bytes 440031306, return code 0) in 14.29 seconds
+0029.990 (0) Table wptk_postmeta: finishing file(s) (1, 31576 KB)
+0030.034 (0) Table wptk_posts: Total expected rows (approximate): 3575
+0032.945 (0) Table wptk_posts: Rows added in this batch (next record: 8621): 3575 (uncompressed bytes in this segment=126253580) in 2.95 seconds
+0032.959 (0) Table wptk_posts: Total expected rows (via COUNT): 3575
+0032.962 (0) Table wptk_posts: Rows added in this batch (next record: 8621): 0 (uncompressed bytes in this segment=0) in 0.00 seconds
+0032.970 (0) Table wptk_posts: finishing file(s) (3, 10123.2 KB)
+0032.977 (0) Table wptk_term_relationships: Total expected rows (approximate): 28
+0032.982 (0) Table wptk_term_relationships: Rows added in this batch (next record: 100000): 28 (uncompressed bytes in this segment=1097) in 0.01 seconds
+0032.988 (0) Table wptk_term_relationships: finishing file(s) (2, 0.5 KB)
+0032.998 (0) Table wptk_term_taxonomy: Total expected rows (via COUNT): 9
+0032.999 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.004 (0) Table wptk_term_taxonomy: Rows added in this batch (next record: 9): 9 (uncompressed bytes in this segment=1237) in 0.01 seconds
+0033.012 (0) Table wptk_term_taxonomy: finishing file(s) (2, 0.5 KB)
+0033.031 (0) Table wptk_termmeta: Total expected rows (via COUNT): 0
+0033.039 (0) Table wptk_termmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=662) in 0.02 seconds
+0033.049 (0) Table wptk_termmeta: finishing file(s) (2, 0.4 KB)
+0033.057 (0) Table wptk_terms: Total expected rows (via COUNT): 9
+0033.059 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.064 (0) Table wptk_terms: Rows added in this batch (next record: 9): 9 (uncompressed bytes in this segment=989) in 0.01 seconds
+0033.072 (0) Table wptk_terms: finishing file(s) (2, 0.5 KB)
+0033.082 (0) Table wptk_actionscheduler_actions: Total expected rows (via COUNT): 19
+0033.083 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.087 (0) Table wptk_actionscheduler_actions: Rows added in this batch (next record: 1817): 19 (uncompressed bytes in this segment=10445) in 0.01 seconds
+0033.096 (0) Table wptk_actionscheduler_actions: finishing file(s) (2, 1.2 KB)
+0033.103 (0) Table wptk_actionscheduler_claims: Total expected rows (via COUNT): 0
+0033.107 (0) Table wptk_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=632) in 0.01 seconds
+0033.113 (0) Table wptk_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0033.120 (0) Table wptk_actionscheduler_groups: Total expected rows (via COUNT): 2
+0033.122 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.126 (0) Table wptk_actionscheduler_groups: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=719) in 0.01 seconds
+0033.133 (0) Table wptk_actionscheduler_groups: finishing file(s) (2, 0.4 KB)
+0033.140 (0) Table wptk_actionscheduler_logs: Total expected rows (via COUNT): 52
+0033.142 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.148 (0) Table wptk_actionscheduler_logs: Rows added in this batch (next record: 64): 52 (uncompressed bytes in this segment=5198) in 0.01 seconds
+0033.155 (0) Table wptk_actionscheduler_logs: finishing file(s) (2, 0.9 KB)
+0033.162 (0) Table wptk_asenha_failed_logins: Total expected rows (via COUNT): 0
+0033.167 (0) Table wptk_asenha_failed_logins: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1034) in 0.01 seconds
+0033.174 (0) Table wptk_asenha_failed_logins: finishing file(s) (2, 0.4 KB)
+0033.181 (0) Table wptk_e_events: Total expected rows (via COUNT): 7
+0033.183 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.187 (0) Table wptk_e_events: Rows added in this batch (next record: 7): 7 (uncompressed bytes in this segment=2042) in 0.01 seconds
+0033.195 (0) Table wptk_e_events: finishing file(s) (2, 0.7 KB)
+0033.205 (0) Table wptk_frm_fields: Total expected rows (via COUNT): 13
+0033.207 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.210 (0) Table wptk_frm_fields: Rows added in this batch (next record: 25): 13 (uncompressed bytes in this segment=14237) in 0.01 seconds
+0033.219 (0) Table wptk_frm_fields: finishing file(s) (2, 1.9 KB)
+0033.230 (0) Table wptk_frm_forms: Total expected rows (via COUNT): 2
+0033.231 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.233 (0) Table wptk_frm_forms: Rows added in this batch (next record: 3): 2 (uncompressed bytes in this segment=3963) in 0.01 seconds
+0033.241 (0) Table wptk_frm_forms: finishing file(s) (2, 1.1 KB)
+0033.251 (0) Table wptk_frm_item_metas: Total expected rows (via COUNT): 0
+0033.255 (0) Table wptk_frm_item_metas: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=716) in 0.01 seconds
+0033.263 (0) Table wptk_frm_item_metas: finishing file(s) (2, 0.4 KB)
+0033.270 (0) Table wptk_frm_items: Total expected rows (via COUNT): 0
+0033.272 (0) Table wptk_frm_items: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1218) in 0.00 seconds
+0033.279 (0) Table wptk_frm_items: finishing file(s) (2, 0.5 KB)
+0033.286 (0) Table wptk_frmt_form_entry: Total expected rows (via COUNT): 0
+0033.288 (0) Table wptk_frmt_form_entry: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=857) in 0.00 seconds
+0033.294 (0) Table wptk_frmt_form_entry: finishing file(s) (2, 0.4 KB)
+0033.303 (0) Table wptk_frmt_form_entry_meta: Total expected rows (via COUNT): 0
+0033.307 (0) Table wptk_frmt_form_entry_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=906) in 0.01 seconds
+0033.315 (0) Table wptk_frmt_form_entry_meta: finishing file(s) (2, 0.4 KB)
+0033.325 (0) Table wptk_frmt_form_reports: Total expected rows (via COUNT): 1
+0033.326 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.330 (0) Table wptk_frmt_form_reports: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1406) in 0.01 seconds
+0033.339 (0) Table wptk_frmt_form_reports: finishing file(s) (2, 0.7 KB)
+0033.345 (0) Table wptk_frmt_form_views: Total expected rows (via COUNT): 1
+0033.347 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.350 (0) Table wptk_frmt_form_views: Rows added in this batch (next record: 2): 1 (uncompressed bytes in this segment=1077) in 0.01 seconds
+0033.356 (0) Table wptk_frmt_form_views: finishing file(s) (2, 0.5 KB)
+0033.358 (0) PHP event: code E_WARNING: filemtime(): stat failed for /home/mljay1/public_html/newsitev4/wp-content/updraft/backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db.gz (line 1923, wp-content/plugins/updraftplus/backup.php)
+0033.360 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_options.table.tmpr13269.gz (1/26/fopen): adding to final database dump
+0033.364 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_options.table.gz (2/26/fopen): adding to final database dump
+0033.366 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_users.table.tmpr5.gz (3/26/fopen): adding to final database dump
+0033.367 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_users.table.gz (4/26/fopen): adding to final database dump
+0033.369 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_usermeta.table.tmpr95.gz (5/26/fopen): adding to final database dump
+0033.371 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_usermeta.table.gz (6/26/fopen): adding to final database dump
+0033.372 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_commentmeta.table.tmpr0.gz (7/26/fopen): adding to final database dump
+0033.374 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_commentmeta.table.gz (8/26/fopen): adding to final database dump
+0033.375 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_comments.table.tmpr0.gz (9/26/fopen): adding to final database dump
+0033.377 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_comments.table.gz (10/26/fopen): adding to final database dump
+0033.378 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_links.table.tmpr0.gz (11/26/fopen): adding to final database dump
+0033.380 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_links.table.gz (12/26/fopen): adding to final database dump
+0033.381 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_postmeta.table.gz (13/26/fopen): adding to final database dump
+0033.775 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_posts.table.tmpr8621.gz (14/26/fopen): adding to final database dump
+0033.902 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_posts.table.tmpr8622.gz (15/26/fopen): adding to final database dump
+0033.905 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_posts.table.gz (16/26/fopen): adding to final database dump
+0033.907 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_term_relationships.table.tmpr100001.gz (17/26/fopen): adding to final database dump
+0033.908 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_term_relationships.table.gz (18/26/fopen): adding to final database dump
+0033.910 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_term_taxonomy.table.tmpr10.gz (19/26/fopen): adding to final database dump
+0033.911 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_term_taxonomy.table.gz (20/26/fopen): adding to final database dump
+0033.913 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_termmeta.table.tmpr0.gz (21/26/fopen): adding to final database dump
+0033.914 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_termmeta.table.gz (22/26/fopen): adding to final database dump
+0033.916 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_terms.table.tmpr10.gz (23/26/fopen): adding to final database dump
+0033.917 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_terms.table.gz (24/26/fopen): adding to final database dump
+0033.919 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_actionscheduler_actions.table.tmpr1818.gz (25/26/fopen): adding to final database dump
+0033.921 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_actionscheduler_actions.table.gz (26/26/fopen): adding to final database dump
+0033.922 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_actionscheduler_claims.table.tmpr0.gz (27/26/fopen): adding to final database dump
+0033.924 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_actionscheduler_claims.table.gz (28/26/fopen): adding to final database dump
+0033.925 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_actionscheduler_groups.table.tmpr3.gz (29/26/fopen): adding to final database dump
+0033.927 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_actionscheduler_groups.table.gz (30/26/fopen): adding to final database dump
+0033.928 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_actionscheduler_logs.table.tmpr65.gz (31/26/fopen): adding to final database dump
+0033.930 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_actionscheduler_logs.table.gz (32/26/fopen): adding to final database dump
+0033.932 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_asenha_failed_logins.table.tmpr0.gz (33/26/fopen): adding to final database dump
+0033.933 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_asenha_failed_logins.table.gz (34/26/fopen): adding to final database dump
+0033.935 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_e_events.table.tmpr8.gz (35/26/fopen): adding to final database dump
+0033.936 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_e_events.table.gz (36/26/fopen): adding to final database dump
+0033.938 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frm_fields.table.tmpr26.gz (37/26/fopen): adding to final database dump
+0033.940 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frm_fields.table.gz (38/26/fopen): adding to final database dump
+0033.941 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frm_forms.table.tmpr4.gz (39/26/fopen): adding to final database dump
+0033.943 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frm_forms.table.gz (40/26/fopen): adding to final database dump
+0033.944 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frm_item_metas.table.tmpr0.gz (41/26/fopen): adding to final database dump
+0033.946 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frm_item_metas.table.gz (42/26/fopen): adding to final database dump
+0033.947 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frm_items.table.tmpr0.gz (43/26/fopen): adding to final database dump
+0033.949 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frm_items.table.gz (44/26/fopen): adding to final database dump
+0033.951 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frmt_form_entry.table.tmpr0.gz (45/26/fopen): adding to final database dump
+0033.952 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frmt_form_entry.table.gz (46/26/fopen): adding to final database dump
+0033.954 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frmt_form_entry_meta.table.tmpr0.gz (47/26/fopen): adding to final database dump
+0033.956 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frmt_form_entry_meta.table.gz (48/26/fopen): adding to final database dump
+0033.957 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frmt_form_reports.table.tmpr2.gz (49/26/fopen): adding to final database dump
+0033.959 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frmt_form_reports.table.gz (50/26/fopen): adding to final database dump
+0033.961 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frmt_form_views.table.tmpr3.gz (51/26/fopen): adding to final database dump
+0033.962 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db-table-wptk_frmt_form_views.table.gz (52/26/fopen): adding to final database dump
+0033.967 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db.gz: finished writing out complete database file (41891 KB)
+0034.664 (0) Total database tables backed up: 26 (backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db.gz, size: 42896521, sha1: d247984e1abb04b0d0730fb54817a43920f292b1, sha256: f671e71ff65ab770817de6d76fb23a32434bd5a7a24fee1a567ecae9955a8a06)
+0034.673 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins.zip: plugins: This file has already been successfully processed
+0034.674 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-plugins2.zip: plugins: This file has already been successfully processed
+0034.676 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-themes.zip: themes: This file has already been successfully processed
+0034.677 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads.zip: uploads: This file has already been successfully processed
+0034.679 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-uploads2.zip: uploads: This file has already been successfully processed
+0034.681 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-others.zip: others: This file has already been successfully processed
+0034.683 (0) backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db.gz: db: This file has not yet been successfully uploaded: will queue
+0034.685 (0) Saving backup history. Total backup size: 115.8 MB
+0034.689 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0034.694 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0034.696 (0) No remote despatch: user chose no remote backup service
+0034.698 (0) Recording as successfully uploaded: backup_2026-01-08-0434_MLNLHOST_87c969f94ed6-db.gz
+0034.702 (0) Prune old backups from local store: nothing to do, since the user disabled local deletion and we are using local backups
+0034.704 (0) Resume backup (87c969f94ed6, 0): finish run
+0034.708 (0) Decremented the semaphore (fd) by 1
+0034.711 (0) Semaphore (fd) unlocked
+0034.713 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0034.718 (0) No email will/can be sent - the user has not configured an email address.
+0034.720 (0) The backup succeeded and is now complete

@@ -1,0 +1,502 @@
+/**
+ * VPS location tabs – static-site UI (desktop + mobile, responsive).
+ * Matches previous Elementor static design: DM Sans, #0A48B3 active, pill tabs, show more on mobile.
+ */
+
+/* Center the hero "Included with all plans" icon list on VPS pages (Elementor Icon List widget) */
+body.page-template-vps-template .elementor-widget-icon-list .elementor-icon-list-items,
+body.whmcs-vps-page .elementor-widget-icon-list .elementor-icon-list-items {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px 22px;
+}
+
+body.page-template-vps-template .elementor-widget-icon-list .elementor-icon-list-item,
+body.whmcs-vps-page .elementor-widget-icon-list .elementor-icon-list-item {
+    display: inline-flex;
+    justify-content: center;
+    margin: 0;
+    white-space: nowrap;
+}
+
+body.page-template-vps-template .elementor-widget-icon-list .elementor-icon-list-text,
+body.whmcs-vps-page .elementor-widget-icon-list .elementor-icon-list-text {
+    text-align: center;
+}
+
+@media (max-width: 767px) {
+    body.page-template-vps-template .elementor-widget-icon-list .elementor-icon-list-items,
+    body.whmcs-vps-page .elementor-widget-icon-list .elementor-icon-list-items {
+        gap: 8px 14px;
+    }
+
+    /* Allow long icon-list text (hero subtitle) to wrap on small screens */
+    body.page-template-vps-template .elementor-widget-icon-list .elementor-icon-list-item,
+    body.whmcs-vps-page .elementor-widget-icon-list .elementor-icon-list-item {
+        white-space: normal;
+        align-items: flex-start;
+    }
+
+    body.page-template-vps-template .elementor-widget-icon-list .elementor-icon-list-text,
+    body.whmcs-vps-page .elementor-widget-icon-list .elementor-icon-list-text {
+        white-space: normal;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        line-height: 1.45;
+    }
+}
+
+.skyrise_company-vps-tabs-wrapper {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: visible;
+}
+
+.skyrise_company-vps-tabs-wrapper * {
+    box-sizing: border-box;
+}
+
+.skyrise_company-vps-tabs-content {
+    overflow: visible;
+}
+
+/* Hide/show PC and mobile tab bars — mobile layout up to 900px to prevent overflow */
+@media (min-width: 901px) {
+    .skyrise_company-vps-mobile-tabs {
+        display: none;
+    }
+    .skyrise_company-vps-desktop-tabs {
+        display: flex;
+    }
+}
+@media (max-width: 900px) {
+    .skyrise_company-vps-tabs-wrapper {
+        padding: 0 8px;
+    }
+    .skyrise_company-vps-mobile-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .skyrise_company-vps-desktop-tabs {
+        display: none;
+    }
+}
+
+/* Shared tab styles – match image2 size */
+.skyrise_company-vps-tabs-wrapper .skyrise_company-vps-tab {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.skyrise_company-vps-tabs-wrapper .skyrise_company-vps-tab.skyrise_company-vps-active {
+    background-color: #0A48B3 !important;
+    color: white !important;
+}
+
+/* Flag icon – circular */
+.skyrise_company-vps-flag-icon {
+    border-radius: 50%;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+}
+
+.skyrise_company-vps-flag-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 50%;
+}
+
+/* Active tab: subtle border so flag reads clearly on blue */
+.skyrise_company-vps-tab.skyrise_company-vps-active .skyrise_company-vps-flag-icon {
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Tab content panels */
+.skyrise_company-vps-tab-content {
+    display: none;
+}
+.skyrise_company-vps-tab-content.skyrise_company-vps-active {
+    display: block;
+    padding-top: 20px;
+}
+
+/* Desktop tabs container – larger spacing like image2 */
+.skyrise_company-vps-desktop-tabs {
+    margin: 0 auto;
+    padding: 16px 12px 20px;
+}
+
+.skyrise_company-vps-desktop-tabs .skyrise_company-vps-tab {
+    padding: 14px 22px;
+    border-radius: 24px;
+    text-align: center;
+    background-color: #F5F5F5;
+    color: #333;
+    transition: background-color 0.3s ease;
+}
+
+.skyrise_company-vps-desktop-tabs .skyrise_company-vps-tab:not(.skyrise_company-vps-active):hover {
+    background-color: #d9d9d9;
+    color: #333 !important;
+}
+
+.skyrise_company-vps-desktop-tabs .skyrise_company-vps-flag-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/* Responsive breakpoints */
+@media (min-width: 1160px) {
+    .skyrise_company-vps-desktop-tabs {
+        flex-wrap: nowrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .skyrise_company-vps-desktop-tabs .skyrise_company-vps-tab {
+        flex: 1 1 auto;
+        min-width: max-content;
+    }
+}
+
+@media (max-width: 1159px) and (min-width: 1025px) {
+    .skyrise_company-vps-desktop-tabs {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    .skyrise_company-vps-desktop-tabs .skyrise_company-vps-tab {
+        flex: 1 1 calc(33.333% - 20px);
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 831px) {
+    .skyrise_company-vps-desktop-tabs {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    .skyrise_company-vps-desktop-tabs .skyrise_company-vps-tab {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 830px) and (min-width: 567px) {
+    .skyrise_company-vps-desktop-tabs {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+    .skyrise_company-vps-desktop-tabs .skyrise_company-vps-tab {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+}
+
+/* Mobile layout (below 900px) — wrap tabs to prevent overflow */
+@media (max-width: 900px) {
+    .skyrise_company-vps-desktop-tabs {
+        display: none;
+    }
+    .skyrise_company-vps-mobile-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 0 4px;
+    }
+    .skyrise_company-vps-mobile-tabs .skyrise_company-vps-tab {
+        padding: 14px 18px;
+        border-radius: 20px;
+        text-align: left;
+        background-color: #F5F5F5;
+        color: #333;
+        transition: background-color 0.3s ease;
+        flex: 1 1 auto;
+        min-width: 0;
+        white-space: normal;
+        word-wrap: break-word;
+        overflow: visible;
+    }
+
+    .skyrise_company-vps-mobile-tabs .skyrise_company-vps-tab:not(.skyrise_company-vps-active):hover {
+        background-color: #e2e2e2;
+        color: #333 !important;
+    }
+    .skyrise_company-vps-mobile-tabs .skyrise_company-vps-flag-icon {
+        width: 24px;
+        height: 24px;
+        flex-shrink: 0;
+    }
+    .skyrise_company-vps-mobile-tabs .skyrise_company-vps-hidden-tab {
+        display: none;
+    }
+    .skyrise_company-vps-show-more {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 10px;
+        padding: 12px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: #333;
+        cursor: pointer;
+        border: none;
+        background: none;
+        width: 100%;
+        font-family: 'DM Sans', sans-serif;
+    }
+    .skyrise_company-vps-show-more:hover,
+    .skyrise_company-vps-show-more:focus {
+        background-color: #F5F5F5;
+        color: #333;
+    }
+    .skyrise_company-vps-expand-icon {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* Very narrow phones: full-width stacked tabs */
+@media (max-width: 380px) {
+    .skyrise_company-vps-mobile-tabs .skyrise_company-vps-tab {
+        flex: 1 1 100%;
+    }
+}
+
+/* Phones & tablets (381–900px): 2 columns so tabs wrap, no overflow */
+@media (min-width: 381px) and (max-width: 900px) {
+    .skyrise_company-vps-mobile-tabs .skyrise_company-vps-tab {
+        flex: 1 1 calc(50% - 6px);
+        min-width: 0;
+    }
+}
+
+@media (max-width: 270px) {
+    .skyrise_company-vps-mobile-tabs .skyrise_company-vps-tab {
+        flex: 1 1 100%;
+    }
+}
+
+/* Minimal loading: no spinner in VPS tabs */
+.skyrise_company-vps-tabs-wrapper .whmcs-loading-minimal {
+    min-height: 0;
+    padding: 0;
+    display: block;
+}
+
+/* ================================
+   VPS PLANS CARD GRID – match image2 size and spacing
+   ================================ */
+.skyrise_company-vps-plans-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+}
+
+@media (max-width: 900px) {
+    .skyrise_company-vps-plans-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .skyrise_company-vps-plans-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 24px;
+        padding: 0 4px;
+    }
+    .skyrise_company-vps-plans-grid .skyrise_company-plan-item {
+        padding: 22px 20px;
+    }
+    .skyrise_company-vps-plans-grid .pricing-plan-title {
+        font-size: 1.2rem;
+    }
+    .skyrise_company-vps-plans-grid .pricing-plan-price .elementor-heading-title {
+        font-size: 1.9rem;
+    }
+    .skyrise_company-vps-plans-grid .pricing-plan-deploy-button .elementor-button {
+        padding: 14px 24px;
+        width: 100%;
+        text-align: center;
+    }
+    .skyrise_company-vps-plans-grid .vps-plan-specs {
+        font-size: 0.95rem;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 360px) {
+    .skyrise_company-vps-plans-grid {
+        gap: 16px;
+        margin-top: 20px;
+    }
+    .skyrise_company-vps-plans-grid .skyrise_company-plan-item {
+        padding: 18px 16px;
+    }
+    .skyrise_company-vps-plans-grid .pricing-plan-title {
+        font-size: 1.1rem;
+    }
+    .skyrise_company-vps-plans-grid .pricing-plan-price .elementor-heading-title {
+        font-size: 1.75rem;
+    }
+}
+
+.skyrise_company-vps-plans-grid .skyrise_company-plan-item {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8e8e8;
+    transition: box-shadow 0.2s ease;
+}
+
+.skyrise_company-vps-plans-grid .skyrise_company-plan-item .skyrise_company-vps-plan-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.skyrise_company-vps-plans-grid .skyrise_company-plan-item:hover {
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+}
+
+.skyrise_company-vps-plans-grid .pricing-plan-title {
+    margin: 0 0 12px 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.skyrise_company-vps-plans-grid .pricing-plan-title .elementor-heading-title {
+    margin: 0;
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.skyrise_company-vps-plans-grid .pricing-plan-price {
+    margin: 0 0 6px 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: #0A48B3;
+}
+
+.skyrise_company-vps-plans-grid .pricing-plan-price .elementor-heading-title {
+    margin: 0;
+    font-size: inherit;
+}
+
+.skyrise_company-vps-plans-grid .pricing-plan-price .mo-text,
+.skyrise_company-vps-plans-grid .pricing-plan-price .yr-text {
+    display: none;
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-billing-period {
+    margin: 0 0 20px 0;
+    font-size: 1rem;
+    color: #666;
+}
+
+.skyrise_company-vps-plans-grid .pricing-plan-deploy-button {
+    margin: 0 0 20px 0;
+}
+
+.skyrise_company-vps-plans-grid .pricing-plan-deploy-button .elementor-button {
+    display: inline-block;
+    padding: 14px 28px;
+    font-size: 1rem;
+    background: #0A48B3;
+    color: #fff !important;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.skyrise_company-vps-plans-grid .pricing-plan-deploy-button .elementor-button:hover {
+    background: #083a8f;
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 1rem;
+    color: #555;
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs .pricing-plan-cpu-list,
+.skyrise_company-vps-plans-grid .vps-plan-specs .pricing-plan-ram-list,
+.skyrise_company-vps-plans-grid .vps-plan-specs .pricing-plan-storage-list,
+.skyrise_company-vps-plans-grid .vps-plan-specs .pricing-plan-bandwidth-list {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs .vps-spec-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.7;
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs .vps-spec-icon-cpu {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23555' stroke-width='2' stroke-linecap='round'%3E%3Crect x='4' y='4' width='16' height='16' rx='2'/%3E%3Cpath d='M9 9h6v6H9z'/%3E%3Cpath d='M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2'/%3E%3C/svg%3E");
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs .vps-spec-icon-storage {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23555' stroke-width='2'%3E%3Crect x='2' y='6' width='20' height='12' rx='1'/%3E%3Cpath d='M6 6V4a2 2 0 012-2h8a2 2 0 012 2v2'/%3E%3Cpath d='M6 18v2a2 2 0 002 2h8a2 2 0 002-2v-2'/%3E%3C/svg%3E");
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs .vps-spec-icon-ram {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23555' stroke-width='2'%3E%3Crect x='2' y='6' width='20' height='12' rx='1'/%3E%3Cpath d='M6 10h1M6 14h1M9 10h1M9 14h1M12 10h1M12 14h1M15 10h1M15 14h1M18 10h1M18 14h1'/%3E%3C/svg%3E");
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs .vps-spec-icon-bandwidth {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23555' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3Cpath d='M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41'/%3E%3C/svg%3E");
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs .pricing-plan-cpu-list:empty,
+.skyrise_company-vps-plans-grid .vps-plan-specs .pricing-plan-ram-list:empty,
+.skyrise_company-vps-plans-grid .vps-plan-specs .pricing-plan-storage-list:empty,
+.skyrise_company-vps-plans-grid .vps-plan-specs .pricing-plan-bandwidth-list:empty {
+    display: none;
+}
+
+.skyrise_company-vps-plans-grid .vps-plan-specs .elementor-icon-list-text {
+    font-size: inherit;
+}

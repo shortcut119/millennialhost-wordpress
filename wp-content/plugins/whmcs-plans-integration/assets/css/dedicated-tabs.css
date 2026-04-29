@@ -1,0 +1,1415 @@
+/**
+ * Dedicated server location tabs + plan card styles.
+ * Matches the production design: DM Sans, #0A48B3 active, table-row layout.
+ *
+ * DOM structure after JS clone:
+ *   .pricing-plans-desktop
+ *     > .pricing-plan-template-desktop.skyrise_company-plan-item  (outer: filter classes, transitions)
+ *       > .skyrise_company-plan-content                           (inner: card visual box)
+ *         > .skyrise_company-tag-*                                (tag badges)
+ *         > .pricing-plan-header                                  (data grid)
+ */
+
+/* ================================================================
+   BASE WRAPPER
+   ================================================================ */
+.skyrise_company-dedicated-tabs-wrapper {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+    overflow-y: visible;
+}
+
+.skyrise_company-dedicated-tabs-wrapper * {
+    box-sizing: border-box;
+}
+
+.skyrise_company-dedicated-tabs-content {
+    min-width: 0;
+    overflow: visible;
+}
+
+.skyrise_company-dedicated-tab-content {
+    overflow: visible;
+    min-height: 0;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+/* ================================================================
+   FILTER BAR: Quick Filter (left) + Location (right)
+   ================================================================ */
+.skyrise_company-dedicated-filter-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: #fff;
+    border: 1px solid rgba(229, 231, 235, 0.9);
+    border-radius: 20px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+    align-items: stretch;
+}
+
+.skyrise_company-dedicated-location-col {
+    flex: 0 0 auto;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.skyrise_company-dedicated-filter-col {
+    flex: 0 0 auto;
+    min-width: 0;
+    max-width: 100%;
+    padding-top: 24px;
+    border-top: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.skyrise_company-dedicated-section-label {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #111827;
+    font-family: 'DM Sans', sans-serif;
+    margin-bottom: 16px;
+    letter-spacing: -0.01em;
+}
+
+/* Quick Filter buttons — consistent spacing between pills */
+.skyrise_company-dedicated-quick-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 14px;
+}
+
+.skyrise_company-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 22px;
+    border-radius: 28px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    background-color: #f8fafc;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    white-space: nowrap;
+}
+
+.skyrise_company-filter-btn:not(.active):hover {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #475569 !important;
+}
+
+.skyrise_company-filter-btn.active {
+    background: linear-gradient(135deg, #0A48B3 0%, #1d4ed8 100%);
+    color: #fff;
+    border-color: #0A48B3;
+    box-shadow: 0 2px 8px rgba(10, 72, 179, 0.3);
+}
+
+/* ================================================================
+   TAB NAVIGATION BAR (location tabs) — 2-column grid, wrap
+   ================================================================ */
+.skyrise_company-dedicated-tabs-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 14px;
+}
+
+.skyrise_company-dedicated-tab {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 28px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    background-color: #f8fafc;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    user-select: none;
+    white-space: nowrap;
+    min-width: 0;
+}
+
+.skyrise_company-dedicated-tab:not(.skyrise_company-dedicated-active):not(.skyrise_company-dedicated-show-more):hover {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #475569 !important;
+}
+
+.skyrise_company-dedicated-tab.skyrise_company-dedicated-active {
+    background: linear-gradient(135deg, #0A48B3 0%, #1d4ed8 100%) !important;
+    color: white !important;
+    border-color: #0A48B3 !important;
+    box-shadow: 0 2px 8px rgba(10, 72, 179, 0.3);
+}
+
+.skyrise_company-dedicated-flag {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.skyrise_company-dedicated-tab.skyrise_company-dedicated-active .skyrise_company-dedicated-flag {
+    border-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}
+
+/* ================================================================
+   PLANS HEADING
+   ================================================================ */
+.skyrise_company-dedicated-plans-heading {
+    margin: 0.5em 0 0.6em;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #111827;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+/* ================================================================
+   TAB CONTENT PANELS
+   ================================================================ */
+.skyrise_company-dedicated-tabs-wrapper .skyrise_company-dedicated-tab-content {
+    display: none !important;
+}
+
+.skyrise_company-dedicated-tabs-wrapper .skyrise_company-dedicated-tab-content.skyrise_company-dedicated-active {
+    display: block !important;
+    min-width: 0;
+}
+
+/* ================================================================
+   HIDDEN TABS + SHOW MORE
+   ================================================================ */
+.skyrise_company-dedicated-hidden-tab {
+    display: none !important;
+}
+
+.skyrise_company-dedicated-show-more {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #64748b;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 8px 0;
+    font-family: 'DM Sans', sans-serif;
+    grid-column: 1 / -1;
+    transition: color 0.2s ease;
+}
+
+.skyrise_company-dedicated-show-more:hover {
+    color: #0A48B3;
+}
+
+.skyrise_company-dedicated-expand-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* ================================================================
+   CITY SUB-FILTER BUTTONS (USA tab)
+   ================================================================ */
+.skyrise_company-city-filter-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 14px;
+    margin-bottom: 20px;
+}
+
+.skyrise_company-city-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 28px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    background-color: #f8fafc;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.skyrise_company-city-filter-btn:not(.active):hover {
+    background-color: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #475569 !important;
+}
+
+.skyrise_company-city-filter-btn.active {
+    background: linear-gradient(135deg, #0A48B3 0%, #1d4ed8 100%);
+    color: #fff;
+    border-color: #0A48B3;
+    box-shadow: 0 2px 8px rgba(10, 72, 179, 0.3);
+}
+
+.skyrise_company-city-filter-expand-icon {
+    width: 14px;
+    height: 14px;
+}
+
+.city-filter-hidden-tab {
+    display: none !important;
+}
+
+/* Quick filter "show more" (mobile) */
+.filter-hidden-tab {
+    display: none;
+}
+
+.skyrise_company-filter-show-more {
+    display: none; /* JS enables on mobile when needed */
+    grid-column: 1 / -1;
+}
+
+.skyrise_company-filter-expand-icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Mobile: when expanded, reveal extra quick filters */
+.skyrise_company-dedicated-quick-filters.is-expanded .filter-hidden-tab {
+    display: inline-flex;
+}
+
+/* Quick filter "Tap to show more/less" — text-link style (matches design) */
+.skyrise_company-filter-show-more.skyrise_company-filter-btn {
+    justify-content: flex-start;
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 8px 0 !important;
+    border-radius: 0 !important;
+    font-size: 0.9rem;
+    font-weight: 500;
+    gap: 6px;
+    color: #65748a !important;
+}
+
+.skyrise_company-filter-show-more.skyrise_company-filter-btn:hover {
+    background: none !important;
+    color: #0A48B3 !important;
+    border: none !important;
+}
+
+.skyrise_company-filter-show-more.skyrise_company-filter-btn .skyrise_company-filter-expand-icon {
+    width: 14px;
+    height: 14px;
+}
+
+/* Desktop: show all buttons, hide "Tap to show more" toggles */
+@media (min-width: 1001px) {
+    .skyrise_company-filter-show-more {
+        display: none !important;
+    }
+    .skyrise_company-dedicated-quick-filters .filter-hidden-tab {
+        display: inline-flex !important;
+    }
+    #skyrise_company-dedicated-showMore {
+        display: none !important;
+    }
+    .skyrise_company-dedicated-tabs-nav .skyrise_company-dedicated-hidden-tab {
+        display: flex !important;
+    }
+}
+
+/* Hide plans block until first applyFilters completes (prevents blink) */
+.skyrise_company-dedicated-tab-content.skyrise_company-plans-loading .pricing-plans-header-row,
+.skyrise_company-dedicated-tab-content.skyrise_company-plans-loading .pricing-plans-desktop,
+.skyrise_company-dedicated-tab-content.skyrise_company-plans-loading .pricing-plans-mobile {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* ================================================================
+   SHARED PLANS TABLE: header + cards use same grid and width
+   ================================================================ */
+.skyrise_company-plans-table {
+    --whmcs-plan-grid: minmax(180px, 1.5fr) minmax(100px, 1fr) minmax(100px, 1fr) minmax(110px, 1fr) minmax(110px, auto);
+    --whmcs-plan-deploy-width: 110px;
+    width: 100%;
+    min-width: 0;
+    overflow: visible;
+}
+
+/* Header row: use transparent side borders so content box matches card inner (card has 1px border each side) */
+.skyrise_company-plans-table .pricing-plans-header-row {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 0;
+    border-left: 1px solid transparent;
+    border-right: 1px solid transparent;
+    border-bottom: 1px solid rgba(229, 231, 235, 0.8);
+    background: linear-gradient(180deg, #fafbfc 0%, #fff 100%);
+    color: #6b7280;
+    font-size: 0.82rem;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+    box-sizing: border-box;
+    letter-spacing: 0.02em;
+}
+
+.pricing-plans-header-inner {
+    flex: 1;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: var(--whmcs-plan-grid);
+    column-gap: 8px;
+    align-items: center;
+    padding: 12px 28px 12px 20px;
+    box-sizing: border-box;
+}
+
+.pricing-header-action {
+    width: var(--whmcs-plan-deploy-width);
+    min-width: var(--whmcs-plan-deploy-width);
+    flex-shrink: 0;
+}
+
+.pricing-plans-header-inner > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.pricing-plans-header-inner svg {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    opacity: 0.7;
+    color: #6b7280;
+}
+
+/* CPU: left-aligned to match card’s left-aligned CPU content */
+.pricing-header-cpu {
+    justify-content: flex-start;
+}
+
+/* Bandwidth, RAM, Storage, Price */
+.pricing-header-bandwidth,
+.pricing-header-ram,
+.pricing-header-storage,
+.pricing-header-price {
+    justify-content: flex-start;
+    padding-left: 20px;
+}
+.pricing-plans-header-inner .pricing-header-bandwidth { padding-left: 20px; }
+.pricing-plans-header-inner .pricing-header-ram { padding-left: 20px; padding-right: 20px; }
+.pricing-plans-header-inner .pricing-header-storage { padding-left: 20px; padding-right: 20px; }
+.pricing-plans-header-inner .pricing-header-price { padding-left: 20px; }
+
+/* ================================================================
+   DESKTOP PLAN CARDS
+   ================================================================ */
+.pricing-plans-desktop {
+    width: 100%;
+}
+
+.pricing-plans-desktop > .pricing-plan-template-desktop {
+    margin-bottom: 16px;
+}
+
+.pricing-plans-desktop > .pricing-plan-template-desktop.js-hidden {
+    display: none;
+}
+
+.pricing-plans-desktop > .pricing-plan-template-desktop:not(.js-hidden) {
+    animation: none;
+}
+
+@keyframes planCardFadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ----------------------------------------------------------------
+   Card container: content left + deploy button right
+   ---------------------------------------------------------------- */
+.pricing-plans-desktop .skyrise_company-plan-content {
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    background: #fff;
+    border: 1px solid rgba(229, 231, 235, 0.6);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s ease;
+}
+
+.pricing-plans-desktop .skyrise_company-plan-content:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(10, 72, 179, 0.06);
+    border-color: rgba(10, 72, 179, 0.15);
+}
+
+/* Main content area (left) */
+.pricing-plans-desktop .pricing-plan-main {
+    flex: 1;
+    min-width: 0;
+    padding: 22px 0px 22px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* ----------------------------------------------------------------
+   Top row: brand (logo + name stacked) | Bandwidth | RAM | Storage | Price
+   Shared grid with header (var from .skyrise_company-plans-table)
+   ---------------------------------------------------------------- */
+.skyrise_company-plans-table .pricing-plan-header {
+    display: grid;
+    grid-template-columns: var(--whmcs-plan-grid);
+    column-gap: 8px;
+    align-items: center;
+    min-width: 0;
+}
+
+.pricing-plans-desktop .pricing-plan-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-right: 12px;
+    min-width: 0;
+}
+
+.pricing-plans-desktop .pricing-plan-brand .pricing-plan-intel-img,
+.pricing-plans-desktop .pricing-plan-brand .pricing-plan-ryzen-img {
+    width: 44px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.06));
+}
+
+.pricing-plans-desktop .pricing-plan-brand .pricing-plan-cpu {
+    margin: 0;
+}
+
+.pricing-plans-desktop .pricing-plan-header .pricing-plan-bandwidth,
+.pricing-plans-desktop .pricing-plan-header .pricing-plan-ram,
+.pricing-plans-desktop .pricing-plan-header .pricing-plan-storage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 12px;
+    padding-right: 12px;
+    border-left: 1px solid rgba(229, 231, 235, 0.8);
+    min-width: 0;
+}
+
+.pricing-plans-desktop .pricing-plan-header .pricing-plan-bandwidth h2.elementor-heading-title,
+.pricing-plans-desktop .pricing-plan-header .pricing-plan-ram h2.elementor-heading-title,
+.pricing-plans-desktop .pricing-plan-header .pricing-plan-storage h2.elementor-heading-title {
+    text-align: center;
+    white-space: normal;
+    word-break: break-word;
+    line-height: 1.3;
+}
+
+.pricing-plans-desktop .pricing-plan-header .pricing-plan-price {
+    padding-left: 30px;
+    padding-right: 30px;
+    border-left: 1px solid rgba(229, 231, 235, 0.8);
+    text-align: right;
+    min-width: 0;
+}
+
+/* ----------------------------------------------------------------
+   Heading typography
+   ---------------------------------------------------------------- */
+.pricing-plans-desktop .pricing-plan-header h2.elementor-heading-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #374151;
+    margin: 0;
+    line-height: 1.4;
+    font-family: 'DM Sans', sans-serif;
+    white-space: nowrap;
+}
+
+.pricing-plans-desktop .pricing-plan-cpu h2.elementor-heading-title {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: #111827;
+    letter-spacing: -0.02em;
+    white-space: normal;
+    word-break: break-word;
+}
+
+.pricing-plans-desktop .pricing-plan-price h2.elementor-heading-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0A48B3;
+    letter-spacing: -0.02em;
+}
+
+/* Price suffix */
+.pricing-plans-desktop .mo-text,
+.pricing-plans-desktop .yr-text {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #6b7280;
+    letter-spacing: 0.02em;
+}
+
+/* ----------------------------------------------------------------
+   Bottom meta row: tags + CPU score + speed + flag + location
+   ---------------------------------------------------------------- */
+.pricing-plans-desktop .pricing-plan-meta-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0;
+    margin-top: 12px;
+    margin-bottom: -22px;
+    margin-left: -32px;
+    margin-right: -32px;
+    padding: 12px 32px 22px;
+    border-top: 1px solid rgba(229, 231, 235, 0.6);
+    background-color: #fafafa;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Tags in meta row — hidden by default, shown inline by JS */
+.pricing-plans-desktop .pricing-plan-meta-row [class^="skyrise_company-tag-"] {
+    display: none;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    white-space: nowrap;
+    margin-right: 14px;
+    line-height: 1.4;
+}
+
+.pricing-plans-desktop .pricing-plan-meta-row .skyrise_company-tag-budget[style*="block"]      { display: inline-flex !important; background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%); color: #0d9488; }
+.pricing-plans-desktop .pricing-plan-meta-row .skyrise_company-tag-memory[style*="block"]      { display: inline-flex !important; background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); color: #1d4ed8; }
+.pricing-plans-desktop .pricing-plan-meta-row .skyrise_company-tag-processor[style*="block"]   { display: inline-flex !important; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); color: #b45309; }
+.pricing-plans-desktop .pricing-plan-meta-row .skyrise_company-tag-big-storage[style*="block"] { display: inline-flex !important; background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%); color: #7c3aed; }
+.pricing-plans-desktop .pricing-plan-meta-row .skyrise_company-tag-10-gbps[style*="block"]     { display: inline-flex !important; background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); color: #0369a1; text-transform: none; }
+.pricing-plans-desktop .pricing-plan-meta-row .skyrise_company-tag-gpu[style*="block"]         { display: inline-flex !important; background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%); color: #9d174d; }
+
+/* Meta text items */
+.pricing-plans-desktop .pricing-plan-meta-row .pricing-plan-cpu-score,
+.pricing-plans-desktop .pricing-plan-meta-row .pricing-plan-speed,
+.pricing-plans-desktop .pricing-plan-meta-row .pricing-plan-location {
+    display: flex;
+    align-items: center;
+}
+
+.pricing-plans-desktop .pricing-plan-meta-row .pricing-plan-cpu-score h2.elementor-heading-title,
+.pricing-plans-desktop .pricing-plan-meta-row .pricing-plan-speed h2.elementor-heading-title,
+.pricing-plans-desktop .pricing-plan-meta-row .pricing-plan-location h2.elementor-heading-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #374151;
+    margin: 0;
+    white-space: nowrap;
+    line-height: 1;
+}
+
+.pricing-plans-desktop .pricing-plan-meta-row .pricing-plan-cpu-score h2.elementor-heading-title::before {
+    content: 'Score: ';
+    font-weight: 700;
+}
+
+/* Bullet separators */
+.pricing-plans-desktop .pricing-plan-meta-dot {
+    margin: 0 10px;
+    color: #9ca3af;
+    font-size: 0.7rem;
+    line-height: 1;
+}
+
+/* Flag images in meta row */
+.pricing-plans-desktop .pricing-plan-meta-row [class^="pricing-plan-location-img-"] {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 6px;
+    flex-shrink: 0;
+    border: 1px solid rgba(229, 231, 235, 0.9);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* ----------------------------------------------------------------
+   Deploy button — full-height blue block on right
+   ---------------------------------------------------------------- */
+.pricing-plans-desktop .skyrise_company-plan-content > .pricing-plan-deploy-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0A48B3 0%, #1d4ed8 100%);
+    min-width: var(--whmcs-plan-deploy-width);
+    width: var(--whmcs-plan-deploy-width);
+    flex-shrink: 0;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.pricing-plans-desktop .skyrise_company-plan-content:hover > .pricing-plan-deploy-button {
+    background: linear-gradient(135deg, #0d5bd4 0%, #2563eb 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 4px 12px rgba(10, 72, 179, 0.25);
+}
+
+.pricing-plans-desktop .skyrise_company-plan-content > .pricing-plan-deploy-button a.elementor-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff !important;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+    text-decoration: none;
+    padding: 0 32px;
+    white-space: nowrap;
+    background: none;
+    border: none;
+    height: 100%;
+    width: 100%;
+    letter-spacing: 0.02em;
+}
+
+/* ================================================================
+   MOBILE PLAN CARDS
+   ================================================================ */
+.pricing-plans-mobile {
+    display: none;
+    overflow: visible;
+    padding-bottom: 32px;
+}
+
+.pricing-plans-mobile > .pricing-plan-template-mobile {
+    margin-bottom: 20px;
+}
+
+.pricing-plans-mobile > .pricing-plan-template-mobile:last-child {
+    margin-bottom: 0;
+}
+
+.pricing-plans-mobile > .pricing-plan-template-mobile.js-hidden {
+    display: none;
+}
+
+.pricing-plans-mobile > .pricing-plan-template-mobile:not(.js-hidden) {
+    animation: none;
+}
+
+.pricing-plans-mobile .skyrise_company-plan-item-mobile {
+    background: #fff;
+    border: 1px solid rgba(229, 231, 235, 0.6);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.pricing-plans-mobile .skyrise_company-plan-item-mobile:active {
+    transform: scale(0.995);
+}
+
+/* Tags row — single line, flex wrap */
+.pricing-plans-mobile .skyrise_company-tags-row-mobile {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 14px 14px 0 0;
+    background: #eff1f3;
+    min-height: 44px;
+    align-items: center;
+}
+
+/* Category tags — inline pills, hidden by default */
+.pricing-plans-mobile .skyrise_company-tags-row-mobile [class^="skyrise_company-tag-"] {
+    display: none;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 6px 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin: 0;
+    border-radius: 8px;
+    color: inherit;
+    white-space: nowrap;
+}
+
+.pricing-plans-mobile .skyrise_company-tag-budget[style*="block"] { display: inline-flex !important; background: #d1fae5; color: #047857; }
+.pricing-plans-mobile .skyrise_company-tag-memory[style*="block"] { display: inline-flex !important; background: #dbeafe; color: #1d4ed8; }
+.pricing-plans-mobile .skyrise_company-tag-processor[style*="block"] { display: inline-flex !important; background: #fef3c7; color: #b45309; }
+.pricing-plans-mobile .skyrise_company-tag-big-storage[style*="block"] { display: inline-flex !important; background: #ede9fe; color: #6d28d9; }
+.pricing-plans-mobile .skyrise_company-tag-10-gbps[style*="block"] { display: inline-flex !important; background: #e0f2fe; color: #0369a1; text-transform: none; }
+.pricing-plans-mobile .skyrise_company-tag-gpu[style*="block"] { display: inline-flex !important; background: #fce7f3; color: #9d174d; }
+
+/* Main content area — processor + price row, subtitle, specs grid */
+.pricing-plans-mobile .pricing-plan-header-mobile {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 8px;
+    gap: 16px;
+}
+
+/* Brand + price in one row, aligned at top */
+.pricing-plans-mobile .pricing-plan-brand-price-row-mobile {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+    min-width: 0;
+}
+
+/* Brand section — vertical stack: logo, name, specs */
+.pricing-plans-mobile .pricing-plan-brand-mobile {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 16px 20px;
+    background: #fff;
+    border-radius: 12px;
+}
+
+/* Price — aligned with top of brand (logo level), right-aligned in its cell */
+.pricing-plans-mobile .pricing-plan-brand-price-row-mobile .pricing-plan-price-mobile {
+    flex-shrink: 0;
+    min-width: 90px;
+    padding-top: 8px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.pricing-plans-mobile .pricing-plan-brand-mobile [class^="pricing-plan-intel-img"],
+.pricing-plans-mobile .pricing-plan-brand-mobile [class^="pricing-plan-ryzen-img"] {
+    width: 44px;
+    height: auto;
+    margin-bottom: 0;
+    object-fit: contain;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.06));
+}
+
+/* Substantial vertical spacing between logo and product name */
+.pricing-plans-mobile .pricing-plan-cpu-meta-mobile {
+    margin-top: 16px;
+    min-width: 0;
+}
+
+.pricing-plans-mobile .pricing-plan-cpu-subtitle-mobile {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 4px 6px;
+    margin-top: 10px;
+    white-space: nowrap;
+}
+
+.pricing-plans-mobile .pricing-plan-cpu-subtitle-mobile .pricing-plan-cpu-score-mobile h2,
+.pricing-plans-mobile .pricing-plan-cpu-subtitle-mobile .pricing-plan-speed-mobile h2 {
+    display: inline;
+    font-size: clamp(0.7rem, 1.8vw, 0.85rem);
+    font-weight: 500;
+    color: #64748b;
+    margin: 0;
+}
+
+.pricing-plans-mobile .pricing-plan-cpu-subtitle-mobile .pricing-plan-cpu-score-mobile h2::before {
+    content: 'Score: ';
+    font-weight: 700;
+}
+
+/* Single tag: full-width colored banner (like second image) */
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single {
+    justify-content: center;
+    padding: 12px 20px;
+}
+
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single [class^="skyrise_company-tag-"] {
+    border-radius: 0;
+    padding: 0;
+    background: transparent !important;
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single.tags-single-budget {
+    background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+}
+
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single.tags-single-memory {
+    background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 100%);
+}
+
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single.tags-single-processor {
+    background: linear-gradient(135deg, #b45309 0%, #d97706 100%);
+}
+
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single.tags-single-big-storage {
+    background: linear-gradient(135deg, #6d28d9 0%, #7c3aed 100%);
+}
+
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single.tags-single-10-gbps {
+    background: linear-gradient(135deg, #0369a1 0%, #0ea5e9 100%);
+}
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single.tags-single-10-gbps [class^="skyrise_company-tag-"] {
+    text-transform: none;
+}
+
+.pricing-plans-mobile .skyrise_company-tags-row-mobile.tags-single.tags-single-gpu {
+    background: linear-gradient(135deg, #9d174d 0%, #be185d 100%);
+}
+
+.pricing-plans-mobile .pricing-plan-meta-sep-mobile {
+    color: #9ca3af;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.pricing-plans-mobile .pricing-plan-price-mobile {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: right;
+    background: #ffffff00;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+/* Specs — two divs: top (Bandwidth | RAM), bottom (Storage) */
+.pricing-plans-mobile .pricing-plan-specs-mobile {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 16px;
+    padding: 20px;
+    border-top: 1px dashed rgba(203, 213, 225, 0.8);
+    border-bottom: 1px dashed rgba(203, 213, 225, 0.8);
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+/* Top div: Bandwidth | RAM side by side */
+.pricing-plans-mobile .specs-top-row-mobile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+}
+
+/* Bottom div: Storage, separated by dashed line */
+.pricing-plans-mobile .specs-bottom-row-mobile {
+    padding-top: 16px;
+    margin-top: 16px;
+    border-top: 1px dashed rgba(203, 213, 225, 0.8);
+}
+
+.pricing-plans-mobile .pricing-plan-bandwidth-mobile,
+.pricing-plans-mobile .pricing-plan-ram-mobile,
+.pricing-plans-mobile .pricing-plan-storage-mobile {
+    padding: 0;
+    background: transparent;
+}
+
+/* Spec block: row 1 (icon + label), row 2 (value) — no ::before */
+.pricing-plans-mobile .pricing-plan-spec-block-mobile {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    background: transparent;
+    border: none;
+    margin: 0;
+}
+
+/* Row 1: icon + label horizontal */
+.pricing-plans-mobile .spec-label-row-mobile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.pricing-plans-mobile .spec-icon-mobile {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Match desktop header icons: CPU chip, signal, RAM stick, hard drive */
+.pricing-plans-mobile .spec-icon-bandwidth {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3Cpath d='M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41'/%3E%3Cpath d='M12 5v4M12 15v4M7 12h4M13 12h4'/%3E%3C/svg%3E");
+}
+
+.pricing-plans-mobile .spec-icon-ram {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2'%3E%3Crect x='2' y='6' width='20' height='12' rx='1'/%3E%3Cpath d='M6 10h1M6 14h1M9 10h1M9 14h1M12 10h1M12 14h1M15 10h1M15 14h1M18 10h1M18 14h1'/%3E%3C/svg%3E");
+}
+
+.pricing-plans-mobile .spec-icon-storage {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2'%3E%3Crect x='2' y='6' width='20' height='12' rx='1'/%3E%3Cpath d='M6 6V4a2 2 0 012-2h8a2 2 0 012 2v2'/%3E%3Cpath d='M6 18v2a2 2 0 002 2h8a2 2 0 002-2v-2'/%3E%3C/svg%3E");
+}
+
+.pricing-plans-mobile .spec-label-mobile {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #64748b;
+    text-transform: none;
+    letter-spacing: 0;
+    margin: 0;
+}
+
+/* Row 2: value with separator */
+.pricing-plans-mobile .spec-value-row-mobile {
+    margin-top: 8px;
+    padding-top: 8px;
+}
+
+.pricing-plans-mobile .spec-value-row-mobile .elementor-heading-title,
+.pricing-plans-mobile .spec-value-row-mobile h2 {
+    font-size: clamp(0.7rem, 2vw, 0.95rem);
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.pricing-plans-mobile .pricing-plan-deploy-button-mobile {
+    grid-column: 1 / -1;
+}
+
+.pricing-plans-mobile .pricing-plan-location-row-mobile {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding-bottom: 8px;
+    padding-bottom: 18px;
+    font-size: 0.88rem;
+    color: #6b7280;
+}
+
+.pricing-plans-mobile .pricing-plan-location-row-mobile [class*="pricing-plan-location-img-"] {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid rgba(229, 231, 235, 0.8);
+}
+
+.pricing-plans-mobile .pricing-plan-header-mobile h2.elementor-heading-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #374151;
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.pricing-plans-mobile .pricing-plan-cpu-mobile h2.elementor-heading-title {
+    font-size: clamp(0.9rem, 3vw, 1.05rem);
+    font-weight: 700;
+    color: #111827;
+    letter-spacing: -0.02em;
+}
+
+.pricing-plans-mobile .pricing-plan-price-mobile h2.elementor-heading-title {
+    font-size: 3rem;
+    text-align: right;
+    font-weight: 700;
+    color: #0A48B3;
+    letter-spacing: -0.02em;
+}
+
+.pricing-plans-mobile .pricing-plan-price-mobile .mo-text,
+.pricing-plans-mobile .pricing-plan-price-mobile .yr-text {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-align: right;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.pricing-plans-mobile .pricing-plan-deploy-button-mobile a.elementor-button {
+    display: block;
+    background: linear-gradient(135deg, #0A48B3 0%, #1d4ed8 100%);
+    color: #fff !important;
+    padding: 16px 28px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    box-shadow: 0 2px 8px rgba(10, 72, 179, 0.2);
+    transition: all 0.2s ease;
+}
+
+.pricing-plans-mobile .pricing-plan-deploy-button-mobile a.elementor-button:hover {
+    background: linear-gradient(135deg, #0d5bd4 0%, #2563eb 100%);
+    box-shadow: 0 4px 14px rgba(10, 72, 179, 0.3);
+}
+
+
+/* Minimal loading state: hide spinner in dynamic tabs */
+.skyrise_company-dedicated-tabs-wrapper .whmcs-loading-minimal {
+    min-height: 0;
+    padding: 0;
+    display: block;
+}
+
+/* ================================================================
+   RESPONSIVE – TABLET (narrower columns, same shared grid + width)
+   Switch to mobile layout at 900px to prevent overflow
+   ================================================================ */
+@media (max-width: 1216px) and (min-width: 1101px) {
+
+    .pricing-plans-desktop .pricing-plan-header .pricing-plan-price {
+        padding-left: 20px;
+        padding-right: 20px;
+        border-left: 1px solid rgba(229, 231, 235, 0.8);
+        text-align: right;
+        min-width: 0;
+    }
+
+    .skyrise_company-dedicated-tab-content {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+}
+
+@media (max-width: 1100px) and (min-width: 1001px) {
+
+    .pricing-plans-desktop .pricing-plan-header .pricing-plan-price {
+        padding-left: 20px;
+        padding-right: 20px;
+        border-left: 1px solid rgba(229, 231, 235, 0.8);
+        text-align: right;
+        min-width: 0;
+    }
+
+    .skyrise_company-dedicated-tab-content {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .skyrise_company-plans-table {
+        --whmcs-plan-grid: minmax(180px, 1.5fr) minmax(90px, 1fr) minmax(90px, 1fr) minmax(90px, 1fr) minmax(90px, auto);
+        --whmcs-plan-deploy-width: 110px;
+    }
+
+    .pricing-plans-header-inner {
+        padding: 12px 24px;
+    }
+
+    .pricing-plans-desktop .pricing-plan-brand {
+        padding-right: 14px;
+    }
+
+    .pricing-plans-desktop .pricing-plan-header .pricing-plan-bandwidth,
+    .pricing-plans-desktop .pricing-plan-header .pricing-plan-ram,
+    .pricing-plans-desktop .pricing-plan-header .pricing-plan-storage {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .pricing-plans-desktop .pricing-plan-header .pricing-plan-price {
+        padding-left: 10px;
+    }
+
+    .pricing-plans-desktop .pricing-plan-main {
+        padding: 18px 0px 18px 24px;
+    }
+
+    .pricing-plans-desktop .pricing-plan-meta-row {
+        margin-bottom: -18px;
+        margin-left: -24px;
+        margin-right: -24px;
+        padding: 12px 24px 18px;
+    }
+}
+
+/* ================================================================
+   RESPONSIVE – TABLET
+   ================================================================ */
+@media (max-width: 1024px) {
+
+    .pricing-plans-desktop .pricing-plan-header .pricing-plan-price {
+        padding-left: 20px;
+        padding-right: 20px;
+        border-left: 1px solid rgba(229, 231, 235, 0.8);
+        text-align: right;
+        min-width: 0;
+    }
+
+    .skyrise_company-dedicated-filter-bar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 24px;
+    }
+
+    .skyrise_company-dedicated-filter-col {
+        max-width: 100%;
+    }
+
+    .skyrise_company-dedicated-tabs-nav {
+        gap: 8px;
+    }
+}
+
+/* ================================================================
+   RESPONSIVE – MOBILE & NARROW TABLET (1000px and below)
+   Switch to mobile cards + compact filters to prevent overflow
+   ================================================================ */
+@media (max-width: 1000px) {
+    .skyrise_company-dedicated-tab-content {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .pricing-plans-desktop,
+    .pricing-plans-header-row {
+        display: none !important;
+    }
+    .pricing-plans-mobile {
+        display: block !important;
+    }
+
+    .skyrise_company-dedicated-filter-bar {
+        flex-direction: column;
+        gap: 24px;
+        padding: 24px 20px 28px;
+        border-radius: 20px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08), 0 1px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .skyrise_company-dedicated-filter-col,
+    .skyrise_company-dedicated-location-col {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .skyrise_company-dedicated-filter-col {
+        padding-top: 24px;
+        border-top: 1px solid rgba(226, 232, 240, 0.8);
+    }
+
+    .skyrise_company-dedicated-section-label {
+        font-size: 1.08rem;
+        margin-bottom: 14px;
+    }
+
+    /* Quick filter pills — 2-col grid with generous spacing */
+    .skyrise_company-dedicated-quick-filters {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px 14px;
+    }
+
+    .skyrise_company-filter-btn {
+        padding: 13px 18px;
+        font-size: 0.9rem;
+        border-radius: 28px;
+        justify-content: center;
+    }
+
+    /* Location pills — same spacing */
+    .skyrise_company-dedicated-tabs-nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px 14px;
+    }
+
+    .skyrise_company-dedicated-tab {
+        padding: 13px 18px;
+        border-radius: 28px;
+        font-size: 0.9rem;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .skyrise_company-dedicated-show-more {
+        grid-column: 1 / -1;
+        justify-self: start;
+        margin-top: 6px;
+        padding: 10px 0;
+    }
+
+    .skyrise_company-dedicated-plans-heading {
+        font-size: 1.2rem;
+        margin-bottom: 18px;
+    }
+
+    /* City filter pills — consistent spacing */
+    .skyrise_company-city-filter-wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px 14px;
+        margin-bottom: 24px;
+    }
+
+    .skyrise_company-city-filter-btn {
+        padding: 12px 18px;
+        font-size: 0.88rem;
+        border-radius: 28px;
+        justify-content: center;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+    .skyrise_company-dedicated-tab-content {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .skyrise_company-dedicated-filter-bar {
+        padding: 20px 18px 24px;
+    }
+
+    .skyrise_company-dedicated-filter-col {
+        padding-top: 20px;
+    }
+
+    .skyrise_company-dedicated-section-label {
+        font-size: 1rem;
+    }
+
+    .skyrise_company-dedicated-quick-filters {
+        gap: 10px 12px;
+    }
+
+    .skyrise_company-filter-btn {
+        padding: 11px 14px;
+        font-size: 0.85rem;
+    }
+
+    .skyrise_company-dedicated-tabs-nav {
+        gap: 10px 12px;
+    }
+
+    .skyrise_company-dedicated-tab {
+        padding: 11px 14px;
+        font-size: 0.85rem;
+        gap: 6px;
+    }
+
+    .skyrise_company-city-filter-wrapper {
+        gap: 10px 12px;
+    }
+
+    .skyrise_company-city-filter-btn {
+        padding: 10px 14px;
+        font-size: 0.82rem;
+    }
+
+    .pricing-plans-mobile .pricing-plan-header-mobile {
+        padding: 18px 18px 16px;
+    }
+
+    .pricing-plans-mobile .spec-icon-mobile {
+        width: 22px;
+        height: 22px;
+    }
+
+    .pricing-plans-mobile .spec-label-mobile {
+        font-size: 0.75rem;
+    }
+
+    .pricing-plans-mobile .spec-value-row-mobile .elementor-heading-title,
+    .pricing-plans-mobile .spec-value-row-mobile h2 {
+        font-size: 0.75rem;
+    }
+
+    .pricing-plans-mobile .pricing-plan-price-mobile h2.elementor-heading-title {
+        font-size: 2.5rem;
+    }
+
+    .pricing-plans-mobile .pricing-plan-cpu-mobile h2.elementor-heading-title {
+        font-size: 0.85rem;
+    }
+
+    .pricing-plans-mobile .pricing-plan-cpu-subtitle-mobile .pricing-plan-cpu-score-mobile h2,
+    .pricing-plans-mobile .pricing-plan-cpu-subtitle-mobile .pricing-plan-speed-mobile h2 {
+        font-size: 0.72rem;
+    }
+
+    .pricing-plans-mobile > .pricing-plan-template-mobile {
+        margin-bottom: 16px;
+    }
+}
+
+@media (max-width: 360px) {
+    .skyrise_company-dedicated-tab-content {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .skyrise_company-dedicated-tab {
+        flex: 1 1 100%;
+    }
+
+    .pricing-plans-mobile .spec-value-row-mobile .elementor-heading-title,
+    .pricing-plans-mobile .spec-value-row-mobile h2 {
+        font-size: 0.68rem;
+    }
+}
+
+/* ================================================================
+   NO LOCATIONS MESSAGE
+   ================================================================ */
+.whmcs-dedicated-no-locations {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+    font-size: 1rem;
+}
+
+.whmcs-dedicated-no-locations a {
+    color: #0A48B3;
+    text-decoration: underline;
+}
